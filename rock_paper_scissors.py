@@ -1,3 +1,9 @@
+# Stefano Tamayo
+# CMP-131
+# Week 10
+# Lab 1
+# Rock Paper Scissors
+# 12/11/26
 import random
 
 
